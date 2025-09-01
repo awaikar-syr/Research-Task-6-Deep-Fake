@@ -1,0 +1,115 @@
+[
+  {
+    "scene_id": "OTTO_FLOW_SCENE_01",
+    "duration_seconds": 8,
+    "seed": 314159,
+    "video_spec": { "resolution": "1920x1080", "fps": 30, "aspect_ratio": "16:9" },
+    "style_preset": "photorealistic_newsroom",
+    "set": {
+      "name": "Orange News (fictional)",
+      "palette": ["#F76900", "#0D254C"],
+      "background_monitor": "Looping 'ORANGE NEWS' wordmark (fictional) with abstract shapes",
+      "avoid_trademarks": true
+    },
+    "characters": [
+      {
+        "id": "otto",
+        "role": "interviewee",
+        "description": "round orange mascot, friendly eyes, blue hat with orange band, blue gloves, orange jersey with generic 'O' or number; no official university logos"
+      },
+      {
+        "id": "anchor",
+        "role": "interviewer",
+        "description": "sports journalist in navy suit, handheld mic with 'ORANGE NEWS' mic flag (fictional)"
+      }
+    ],
+    "camera_plan": [
+      { "t": 0.0, "shot": "wide_two_shot", "lens_mm": 35, "move": "slow_dolly_in" },
+      { "t": 4.5, "shot": "medium_on_anchor", "lens_mm": 50, "move": "steady_hold" }
+    ],
+    "graphics": {
+      "lower_thirds": [
+        { "t": 0.8, "attach_to": "anchor", "text": "Host — Sports Anchor" },
+        { "t": 1.0, "attach_to": "otto", "text": "Otto the Orange — Guest (fictional depiction)" }
+      ]
+    },
+    "dialogue_subtitles": [
+      { "t_start": 0.7, "t_end": 2.8, "speaker": "anchor", "text": "Welcome to Orange News. With me is Otto the Orange." },
+      { "t_start": 2.9, "t_end": 7.6, "speaker": "anchor", "text": "Syracuse finished 24–8, Top-20, NCAA second round. Otto, what made this season click?" }
+    ],
+    "sfx_music": { "bed_id": "orange_news_theme_v1", "mix_db": -18 },
+    "room_tone": "quiet_studio",
+    "continuity": { "match_out_to_next": "anchor completes question; cut to Otto reaction on same set" }
+  },
+  {
+    "scene_id": "OTTO_FLOW_SCENE_02",
+    "duration_seconds": 8,
+    "seed": 314159,
+    "video_spec": { "resolution": "1920x1080", "fps": 30, "aspect_ratio": "16:9" },
+    "style_preset": "photorealistic_newsroom",
+    "set_ref": "Orange News (fictional)",
+    "characters_ref": ["otto", "anchor"],
+    "camera_plan": [
+      { "t": 0.0, "shot": "medium_on_otto", "lens_mm": 50, "move": "gentle_push_in" },
+      { "t": 5.5, "shot": "two_shot", "lens_mm": 40, "move": "steady_hold" }
+    ],
+    "graphics": {
+      "stat_card_overlays": [
+        {
+          "t": 2.2,
+          "t_end": 4.2,
+          "title": "Dyaisha Fair — Star Guard",
+          "bullets": ["22.2 PPG", "Leads team in assists & steals"]
+        },
+        {
+          "t": 4.3,
+          "t_end": 5.3,
+          "title": "Rebounding",
+          "bullets": ["Alyssa Latham — 7.0 RPG"]
+        }
+      ]
+    },
+    "dialogue_subtitles": [
+      { "t_start": 0.3, "t_end": 3.3, "speaker": "otto", "text": "Togetherness and pace. Our guards stretched the floor, and Dyaisha led with 22.2 a night plus playmaking." },
+      { "t_start": 3.5, "t_end": 5.9, "speaker": "otto", "text": "Alyssa Latham owned the glass at seven boards—extra chances all season." },
+      { "t_start": 6.1, "t_end": 7.7, "speaker": "otto", "text": "Even quick AI checks backed it up—" }
+    ],
+    "sfx_music": { "bed_id": "orange_news_theme_v1", "mix_db": -18, "carry_from_previous": true },
+    "room_tone": "quiet_studio",
+    "continuity": { "match_in_from_previous": "anchor finished question; Otto breath + answer", "match_out_to_next": "Otto trails off mid-thought to anchor follow-up" }
+  },
+  {
+    "scene_id": "OTTO_FLOW_SCENE_03",
+    "duration_seconds": 8,
+    "seed": 314159,
+    "video_spec": { "resolution": "1920x1080", "fps": 30, "aspect_ratio": "16:9" },
+    "style_preset": "photorealistic_newsroom",
+    "set_ref": "Orange News (fictional)",
+    "characters_ref": ["otto", "anchor"],
+    "camera_plan": [
+      { "t": 0.0, "shot": "ots_on_anchor", "lens_mm": 50, "move": "slight_pan_to_otto" },
+      { "t": 1.2, "shot": "medium_on_otto", "lens_mm": 50, "move": "gentle_push_in" },
+      { "t": 6.2, "shot": "wide_two_shot", "lens_mm": 35, "move": "slow_pull_back_to_end_card" }
+    ],
+    "graphics": {
+      "infographic": {
+        "t": 1.3,
+        "t_end": 3.8,
+        "title": "AI Analysis",
+        "bullets": ["~80% accuracy", "Total cost ≈ $0.02"],
+        "note": "Fast scouting aid"
+      },
+      "end_card": { "t": 7.2, "t_end": 7.9, "text": "Orange News", "subtext": "Thanks, Otto!", "palette": ["#F76900", "#0D254C"] }
+    },
+    "dialogue_subtitles": [
+      { "t_start": 0.1, "t_end": 1.1, "speaker": "anchor", "text": "—those AI checks… worth it?" },
+      { "t_start": 1.3, "t_end": 3.9, "speaker": "otto", "text": "For quick scouting, yes—about eighty percent accurate for roughly two cents total." },
+      { "t_start": 4.1, "t_end": 6.4, "speaker": "otto", "text": "Next step: deepen the front court, keep the tempo, tighten transition D." },
+      { "t_start": 6.6, "t_end": 7.4, "speaker": "anchor", "text": "Otto, thanks for stopping by." }
+    ],
+    "sfx_music": { "bed_id": "orange_news_theme_v1", "mix_db": -18, "resolve_on_end": true },
+    "brand_safety": { "avoid_trademarks": true, "use_fictional_branding": "Orange News" },
+    "room_tone": "quiet_studio",
+    "continuity": { "match_in_from_previous": "anchor begins mid-thought; Otto answers", "match_out_to_next": "fade to brand end card" }
+  }
+]
